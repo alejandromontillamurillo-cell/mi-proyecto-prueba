@@ -1,6 +1,38 @@
+<div align="center">
+
 # Creative Web Universe
 
-Showcase frontend con **15 conceptos de sitios e interfaces** agrupados en tres ambientes visuales: tecnología, cultura/creatividad y marcas premium. Cada propuesta tiene identidad visual propia y comparte una navegación común.
+**15 conceptos de interfaces web · 3 ambientes visuales · React + TypeScript + Vite**
+
+![React 19](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Conceptos](https://img.shields.io/badge/conceptos-15-7C3AED?style=flat-square)
+
+</div>
+
+> Showcase frontend con **15 conceptos de sitios e interfaces** agrupados en tres ambientes visuales: tecnología, cultura/creatividad y marcas premium. Cada propuesta tiene identidad visual propia y comparte una navegación común.
+
+## Navegación
+
+[Explorar características](#qué-incluye) · [Tecnologías](#tecnologías) · [Ejecutar](#ejecutar-en-local) · [Código](#organización-del-código) · [Ampliar](#ampliar-la-colección)
+
+## Qué incluye
+
+| Tecnología | Cultura y creatividad | Marcas premium |
+|---|---|---|
+| Interfaces de temática tecnológica | Propuestas de cultura y creatividad | Conceptos visuales para marcas premium |
+
+- 15 propuestas con identidad visual propia.
+- Navegación compartida entre tarjetas y vistas de detalle.
+- Diseño adaptable, animaciones y sistema visual basado en CSS.
+
+## Vista previa
+
+<!-- Para mostrar capturas, añade una imagen real al repositorio (por ejemplo, docs/preview.png)
+     y activa esta línea. No dejes una ruta a una imagen que aún no exista.
+![Vista previa de Creative Web Universe](docs/preview.png)
+-->
 
 ## Tecnologías
 
@@ -37,4 +69,6 @@ npm run preview
 
 Añade un registro tipado en `src/data/projects.ts` con identificador, ruta, categoría, textos, colores, imagen y etiquetas. Las tarjetas y vistas de detalle se generan desde esos datos.
 
-Proyecto de showcase y práctica de frontend; las propuestas son conceptos visuales, no servicios comerciales desplegados.
+---
+
+**Nota:** Proyecto de showcase y práctica de frontend; las propuestas son conceptos visuales, no servicios comerciales desplegados.
